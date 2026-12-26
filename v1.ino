@@ -57,7 +57,7 @@ void GetcsiNum(void *ctx, wifi_csi_info_t *info){ // ctx, storage to store extra
     i = i+2; //each pair in a packet is one frequency,
   }
   float average_of_one_packet = total / (n/2);
-  filtered_value = 0.8 * filtered_value + 0.2 * average_of_one_packet;
+  filtered_value = 0.8 * filtered_value + 0.2 * average_of_one_packet; //80% of all previous packets and 20 on current packets
   Serial.println(n);
   Serial.println(filtered_value);
   
